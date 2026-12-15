@@ -165,7 +165,8 @@ async function loadSlot(n,force=false){
  let timer=setTimeout(()=>controller.abort(),120000);
  try{
   const result=await cachedVideo(SLOTS[n],controller.signal,(size,total)=>{if(current())notice(total?'Caching video · '+Math.min(99,Math.floor(size/total*100))+'% · '+mb(size)+' / '+mb(total):'Caching video · '+mb(size))},force);
-  if(!current())return;
+  if(generation!==cacheGeneration)return;
+  if(controller.signal.aborted)throw new DOMException('Aborted','AbortError');
   localVideoURL=URL.createObjectURL(result.blob);video.src=localVideoURL;notice(result.saved?'Video cached · ready to play':'Video loaded · ready to play');
  }catch(e){
   if(generation!==cacheGeneration)return;
