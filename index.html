@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en" data-slot="1">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#050609"><title>Johan Frost — Profile</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#050609"><meta name="description" content="Johan Frost — independent developer, founder of DAIKO 水. Enter the cinematic profile experience."><meta name="color-scheme" content="dark"><meta property="og:type" content="website"><meta property="og:title" content="Johan Frost — Profile"><meta property="og:description" content="Independent developer · Founder of DAIKO 水"><meta property="og:image" content="https://res.cloudinary.com/twrzshwl/image/upload/v1788623457/df69b7a0f847a4785d71f3134a640f7d.jpg"><meta name="twitter:card" content="summary"><title>Johan Frost — Profile</title>
 <style>
 *{box-sizing:border-box} [hidden]{display:none!important} :root{color-scheme:dark;--accent:#a1b5ff;--glow:#7589ff45;--line:#ffffff20;--text:#f5f5fa;--muted:#c5c7d1;--glass:#10121bb0;--safe-top:env(safe-area-inset-top,0px);--safe-bottom:env(safe-area-inset-bottom,0px);--safe-left:env(safe-area-inset-left,0px);--safe-right:env(safe-area-inset-right,0px)}
 :root[data-slot="2"]{--accent:#bfc9ff;--glow:#8295ff55;--glass:#0b1020b0}:root[data-slot="3"]{--accent:#ff9b9f;--glow:#ff38484a;--glass:#180b11b0}:root[data-slot="6"]{--accent:#c7a8ff;--glow:#9b6bff55}
@@ -111,6 +111,44 @@ html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#050609;col
 .profile-watermark-link{display:inline-flex;align-items:center;gap:8px;padding:7px 10px;border:1px solid var(--line);border-radius:9px;background:var(--glass);color:var(--accent);font-weight:750;white-space:nowrap}
 .profile-watermark-link svg{width:14px;height:14px;fill:currentColor;stroke:none}
 @media(max-width:520px){.profile-watermark{bottom:calc(82px + var(--safe-bottom,env(safe-area-inset-bottom)));padding:8px 10px;font-size:10px}.profile-watermark-link{padding:7px 8px}.social .pill{min-width:116px}}
+</style>
+<style id="masterpiece-evolution">
+/* Refinement layer: preserves the original cinema and player architecture. */
+:root{--accent-soft:color-mix(in srgb,var(--accent) 18%,transparent);--ease-out:cubic-bezier(.16,1,.3,1)}
+button,a{-webkit-tap-highlight-color:transparent}
+.profile{isolation:isolate;will-change:transform,opacity;transition:border-color .35s ease,box-shadow .35s ease,background .35s ease}
+.profile::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;pointer-events:none;background:linear-gradient(135deg,#ffffff0d,transparent 38%,#ffffff08);opacity:.75}
+.profile .avatar{overflow:hidden;position:relative;flex:none;transition:transform .45s var(--ease-out),box-shadow .45s ease,border-color .35s ease}
+.profile .avatar img{width:100%;height:100%;object-fit:cover;border-radius:inherit;transition:transform .7s var(--ease-out),filter .45s ease}
+.profile:hover .avatar{transform:translateY(-2px);box-shadow:0 7px 28px #0008,0 0 0 4px var(--accent-soft)}
+.profile:hover .avatar img{transform:scale(1.045)}
+.profile .name{transition:letter-spacing .35s ease,text-shadow .35s ease}
+.profile:hover .name{letter-spacing:-.055em}
+.profile .profile-traits>span{transition:transform .25s var(--ease-out),border-color .25s ease,background .25s ease}
+.profile .profile-traits>span:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--accent) 58%,transparent);background:var(--accent-soft)}
+.profile .social .pill{transition:transform .25s var(--ease-out),background .25s ease,border-color .25s ease,box-shadow .25s ease}
+.profile .social .pill:hover{transform:translateY(-2px);box-shadow:0 7px 20px #0004,0 0 18px var(--glow)}
+.iconbtn,.roll-toggle,.gate-full,.slots button{transition:transform .22s var(--ease-out),background .22s ease,border-color .22s ease,box-shadow .22s ease,color .22s ease}
+.iconbtn:hover,.roll-toggle:hover,.gate-full:hover{transform:translateY(-2px);border-color:#ffffff70;box-shadow:0 7px 24px #0006,0 0 16px var(--glow)}
+.iconbtn:active,.roll-toggle:active,.gate-full:active,.slots button:active{transform:scale(.95)}
+.profile-watermark{transition:background .3s ease,border-color .3s ease,box-shadow .3s ease}
+.profile-watermark-link{transition:transform .22s var(--ease-out),background .22s ease,border-color .22s ease}
+.profile-watermark-link:hover{transform:translateY(-1px);background:var(--accent-soft);border-color:color-mix(in srgb,var(--accent) 55%,transparent)}
+#notice{animation:noticeIn .24s var(--ease-out) both}
+@keyframes noticeIn{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:520px){
+ .profile{width:min(326px,calc(100vw - 32px));padding:19px 17px 16px;gap:7px}
+ .profile .avatar{width:76px;height:76px}
+ .profile .name{font-size:clamp(23px,7vw,29px)}
+ .profile-traits{gap:6px;margin:12px auto 10px}
+ .profile-traits>span{min-height:30px;padding:6px 10px;font-size:10px}
+ .profile .social{gap:7px}
+ .profile .social .pill{min-height:34px;padding:6px 10px}
+}
+@media(hover:none){.profile:hover .avatar,.profile:hover .avatar img,.profile:hover .name,.profile .profile-traits>span:hover,.profile .social .pill:hover,.iconbtn:hover,.roll-toggle:hover{transform:none;box-shadow:initial}}
+@media(prefers-reduced-motion:reduce){
+ .profile,.profile::before,.profile .avatar,.profile .avatar img,.profile .name,.profile .profile-traits>span,.profile .social .pill,.iconbtn,.roll-toggle,.gate-full,.slots button,.profile-watermark,.profile-watermark-link,#notice{animation:none!important;transition:none!important;will-change:auto}
+}
 </style>
 </head>
 <body>
@@ -258,7 +296,7 @@ let rollOpen=false;
 function setRoll(on){if(!on&&rollPanel.contains(document.activeElement))rollToggle.focus({preventScroll:true});rollOpen=!!on;dock.classList.toggle('roll-open',rollOpen);rollPanel.inert=!rollOpen;rollPanel.setAttribute('aria-hidden',String(!rollOpen));rollToggle.setAttribute('aria-expanded',String(rollOpen));rollToggle.setAttribute('aria-label',rollOpen?'Hide player controls':'Show player controls');rollToggle.title=rollOpen?'Hide player controls':'Show player controls';if(rollOpen)Array.from(rollPanel.querySelectorAll('button:not([hidden])')).forEach((b,i)=>b.style.setProperty('--roll-delay',(i*28)+'ms'))}
 rollToggle.addEventListener('click',()=>setRoll(!rollOpen));document.addEventListener('keydown',e=>{if(e.key==='Escape'&&rollOpen){e.preventDefault();setRoll(false)}});setRoll(false);
 $('authorBack').addEventListener('click',()=>host()?.close());document.addEventListener('pointerdown',persistVideoStorage,{once:true});
-$('enterBtn').addEventListener('click',enter);$('exitBtn').addEventListener('click',async()=>{localImmersive=false;try{const h=host();if(h){await h.exitFullscreen(window)}else{const fn=document.exitFullscreen||document.webkitExitFullscreen;await fn?.call(document)}}catch{}sync()});window.addEventListener('message',e=>{if(e.source===window.parent&&e.origin===location.origin&&e.data?.type==='ak-author-screen')sync()});document.addEventListener('fullscreenchange',sync);document.addEventListener('webkitfullscreenchange',sync);landscape.addEventListener?.('change',sync);window.addEventListener('resize',sync);document.addEventListener('visibilitychange',()=>document.hidden?video.pause():(play(),actx&&actx.state==='suspended'&&actx.resume().catch(()=>{})));
+$('enterBtn').addEventListener('click',enter);$('exitBtn').addEventListener('click',async()=>{localImmersive=false;try{const h=host();if(h){await h.exitFullscreen(window)}else{const fn=document.exitFullscreen||document.webkitExitFullscreen;await fn?.call(document)}}catch{}sync()});window.addEventListener('message',e=>{if(e.source===window.parent&&e.origin===location.origin&&e.data?.type==='ak-author-screen')sync()});document.addEventListener('fullscreenchange',sync);document.addEventListener('webkitfullscreenchange',sync);landscape.addEventListener?.('change',sync);window.addEventListener('resize',sync);document.addEventListener('visibilitychange',()=>{if(document.hidden){video.pause();if(vizRAF){cancelAnimationFrame(vizRAF);vizRAF=0}}else{play();if(audioOnly&&!vizRAF)vizRAF=requestAnimationFrame(drawViz);if(actx&&actx.state==='suspended')actx.resume().catch(()=>{})}});
 
 /* ── Audio-only mode + visualizer ───────────────────────────── */
 let actx=null,analyser=null,sourceNode=null,dataArr=null,vizRAF=0,vizFallback=false,t=0;
@@ -337,6 +375,6 @@ $('avatar').addEventListener('load',()=>{$('avatar').hidden=false});$('avatar').
 video.addEventListener('loadedmetadata',()=>{$('quality').textContent=(smooth?'Smooth · ':'')+(video.videoWidth&&video.videoHeight?`${video.videoWidth} × ${video.videoHeight}`:'Original')});video.addEventListener('playing',()=>{notice(audioBlocked&&sound?'Tap the speaker to enable sound.':'');updatePlay()});video.addEventListener('pause',updatePlay);video.addEventListener('waiting',()=>{if(permitted()&&!caching&&!paused&&video.readyState<2&&video.currentTime===0)notice('Loading video…')});video.addEventListener('error',()=>{if(permitted()&&!caching&&video.getAttribute('src'))notice('Video could not load. Check your connection.',true)});$('retry').addEventListener('click',()=>loadSlot(slot,true));
 $('soundBtn').addEventListener('click',toggleSound);$('cleanSound').addEventListener('click',toggleSound);$('playBtn').addEventListener('click',()=>{if(caching){paused=!paused;updatePlay();return}if(video.paused){paused=false;play()}else{paused=true;video.pause();notice('')}});$('fitBtn').addEventListener('click',()=>{const fill=exp.classList.toggle('fill');$('fitBtn').setAttribute('aria-pressed',String(fill));$('fitBtn').title=fill?'Fill screen (cropped) — tap for entire frame':'Entire frame — tap to fill screen'});$('perfToggle').addEventListener('click',()=>{low=!low;save('low',low?'1':'0');perf()});$('profileToggle').addEventListener('click',()=>{const hide=exp.classList.toggle('cinema');$('profileToggle').setAttribute('aria-pressed',String(hide));$('profileToggle').setAttribute('aria-label',hide?'Show profile':'Hide profile');$('profileToggle').title=hide?'Show profile':'Hide profile'});
 function cleanMode(on){clean=on;exp.classList.toggle('clean',on);$('interface').inert=on;if(on){setRoll(false);$('restoreUI').focus()}else rollToggle.focus()}
-$('cleanToggle').addEventListener('click',()=>cleanMode(true));$('restoreUI').addEventListener('click',()=>cleanMode(false));document.addEventListener('keydown',e=>{if(!permitted()||e.target.closest('button,a,input'))return;if(['1','2','3','6'].includes(e.key))loadSlot(+e.key);if(e.key.toLowerCase()==='h')cleanMode(!clean);if(e.key.toLowerCase()==='m')toggleSound();if(e.key.toLowerCase()==='a')setAudioOnly(!audioOnly)});updateSound();sync();
+$('cleanToggle').addEventListener('click',()=>cleanMode(true));$('restoreUI').addEventListener('click',()=>cleanMode(false));document.addEventListener('keydown',e=>{if(!permitted()||(e.target instanceof Element&&e.target.closest('button,a,input,textarea,select,[contenteditable="true"]')))return;if(['1','2','3','6'].includes(e.key))loadSlot(+e.key);if(e.key.toLowerCase()==='h')cleanMode(!clean);if(e.key.toLowerCase()==='m')toggleSound();if(e.key.toLowerCase()==='a')setAudioOnly(!audioOnly)});updateSound();sync();
 })();
 </script></body></html>
